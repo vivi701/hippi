@@ -1,0 +1,354 @@
+/* ====================== ОБЩИЕ СТИЛИ ====================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* ====================== HEADER ====================== */
+header {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 64px;
+    height: 64px;
+    background: #e8e4d8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 18px;
+    color: #333;
+}
+
+.nav {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.nav li a {
+     font-family: 'Roboto', sans-serif;
+    font-style: italic;
+    font-size: 20px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.nav li a:hover {
+    color: #a67c5d;
+}
+
+/* ====================== HERO ====================== */
+.hero {
+    background: #000000;
+    color: #fff;
+    min-height: 640px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    width: 100%;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-title {
+    font-family: 'Philosopher', serif;
+    font-style: italic;
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin-bottom: 8px;
+}
+
+.hero-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    opacity: 0.9;
+    margin-bottom: 40px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #fff;
+    color: #000;
+    padding: 16px 42px;
+    border-radius: 15px;
+    font-family: 'Philosopher', serif;
+    font-style: italic;
+    font-weight: 600;
+    text-transform: lowercase;
+    text-decoration: none;
+    font-size: 32px;
+    transition: all 0.3s;
+}
+
+.hero-btn:hover {
+    background: #a67c5d;
+    color: #fff;
+}
+
+.hero-image {
+    font-weight: auto; height: 800px;
+    display: flex;
+    text-align: right;
+}
+
+.hero-image img {
+    max-height: 520px;
+    width: auto;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* ====================== ABOUT ====================== */
+.about {
+    background: #fff;
+    padding: 100px 0;
+}
+
+.about-text {
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.45;
+    color: #555;
+}
+
+/* ====================== MARKET ====================== */
+.market {
+    background: #fff;
+    padding-bottom: 80px;
+}
+
+.market-title {
+    font-family: 'Philosopher', serif;
+    font-size: 48px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.market-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.col img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.info-box {
+    background: #f9f7f2;
+    padding: 25px 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.date {
+    font-family: 'Philosopher', serif;
+    font-style: italic;
+    font-size: 32px;
+    font-weight: 700;
+    color: #2c2c2c;
+    margin-bottom: 10px;
+}
+
+.place {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 10px 0;
+    line-height: 1.4;
+}
+
+.time {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    background: #e8e4d8;
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 40px;
+    margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+    .market-container {
+        flex-direction: column;
+    }
+}
+
+/* ====================== PROGRAMS ====================== */
+.programs {
+    background: #fff;
+    padding: 80px 0;
+}
+
+.programs-title {
+    font-family: 'Philosopher', serif;
+    font-style: italic;
+    font-size: 48px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.programs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.program-card {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    background: #fff;
+}
+
+.gallery img {
+    width: 900px; /* Общий размер для всех */
+    height: 324px;
+}
+
+.special-img {
+    width: 440px; /* Уникальный размер */
+    height: 680px;
+}
+
+.program-info {
+    padding: 22px;
+}
+
+.program-date {
+    font-family: 'Philosopher', serif;
+    font-style: italic;
+    font-size: 32px;
+    color: #888;
+    margin-bottom: 6px;
+}
+
+.program-name {
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.more-btn {
+    display: block;
+    margin: 60px auto 0;
+    background: #3c3c3c;
+    color: #fff;
+    button: {width: 440px;height: 70px;};
+    border-radius: 15px;
+    text-align: center;
+    max-width: 260px;
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+/* ====================== FOOTER ====================== */
+footer {
+    background: #d2d0c8;
+    color: #333;
+    padding: 50px 0 30px;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-logo {
+    width: 64px;
+    height: 64px;
+    background: #e8e4d8;
+}
+
+.footer-info {
+    font-family: 'Roboto', sans-serif;
+    font-style: italic;
+    font-size: 24px;
+    line-height: 1.6;
+}
+
+.footer-links {
+    display: flex;
+    gap: 60px;
+}
+
+.footer-links a {
+    color: #333;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* ====================== АДАПТИВ ====================== */
+@media (max-width: 1024px) {
+    .market-grid { grid-template-columns: 1fr; }
+    .hero-content { flex-direction: column; text-align: center; gap: 40px; }
+    .hero-title { font-size: 58px; }
+}

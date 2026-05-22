@@ -290,7 +290,8 @@ header {
     margin: 60px auto 0;
     background: #3c3c3c;
     color: #fff;
-    button: {width: 440px;height: 70px;};
+    width: 440px;
+    height: 70px;
     border-radius: 15px;
     text-align: center;
     max-width: 260px;
